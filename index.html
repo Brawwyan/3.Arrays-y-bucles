@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Arrays y bucles</h1>
+    <button onclick="diceJugador()">Dice Jugador</button>
+    <script>
+        let jugadores = ["Vinicius Junior", "Jude Bellingham" , "Kylian Mbappe" , "Luka Modric" , "Federico Valverde"];
+        function diceJugador(){
+        let numeroJugador=prompt("Dime el numero del Jugador");
+        if (numeroJugador<1){
+            alert("numero erroneo");
+        }
+        else{
+            alert(jugadores[numeroJugador-1]);
+        }
+    }
+        function listaJugadoes(){
+            let i = 0;
+            while (i<jugadores.length){
+                document.writeln( jugadores [i] + "<br>");
+                i=i+1;
+            }
+        }
+    </script>
+</body>
+</html>
